@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 43 25% 94%;
+    --foreground: 20 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 25% 15%;
+
+    --primary: 18 45% 45%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 43 20% 85%;
+    --secondary-foreground: 20 25% 15%;
+
+    --muted: 43 15% 88%;
+    --muted-foreground: 20 15% 35%;
+
+    --accent: 18 45% 45%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 43 15% 82%;
+    --input: 43 15% 82%;
+    --ring: 18 45% 45%;
+
+    --radius: 0.5rem;
+
+    --pathfinder-primary: 18 45% 45%;
+    --pathfinder-secondary: 22 38% 55%;
+    --pathfinder-accent: 25 35% 65%;
+    --pathfinder-light: 43 25% 94%;
+    --pathfinder-dark: 20 25% 15%;
+
+    --sidebar-background: 43 25% 94%;
+    --sidebar-foreground: 20 25% 15%;
+    --sidebar-primary: 18 45% 45%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 43 15% 88%;
+    --sidebar-accent-foreground: 20 25% 15%;
+    --sidebar-border: 43 15% 82%;
+    --sidebar-ring: 18 45% 45%;
+  }
+
+  .dark {
+    --background: 20 25% 8%;
+    --foreground: 43 25% 94%;
+
+    --card: 20 25% 12%;
+    --card-foreground: 43 25% 94%;
+
+    --popover: 20 25% 12%;
+    --popover-foreground: 43 25% 94%;
+
+    --primary: 25 35% 65%;
+    --primary-foreground: 20 25% 8%;
+
+    --secondary: 20 15% 18%;
+    --secondary-foreground: 43 25% 94%;
+
+    --muted: 20 15% 18%;
+    --muted-foreground: 43 15% 65%;
+
+    --accent: 25 35% 65%;
+    --accent-foreground: 20 25% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 43 25% 94%;
+
+    --border: 20 15% 18%;
+    --input: 20 15% 18%;
+    --ring: 25 35% 65%;
+
+    --pathfinder-primary: 25 35% 65%;
+    --pathfinder-secondary: 22 38% 55%;
+    --pathfinder-accent: 18 45% 45%;
+    --pathfinder-light: 20 25% 8%;
+    --pathfinder-dark: 43 25% 94%;
+
+    --sidebar-background: 20 25% 8%;
+    --sidebar-foreground: 43 25% 94%;
+    --sidebar-primary: 25 35% 65%;
+    --sidebar-primary-foreground: 20 25% 8%;
+    --sidebar-accent: 20 15% 18%;
+    --sidebar-accent-foreground: 43 25% 94%;
+    --sidebar-border: 20 15% 18%;
+    --sidebar-ring: 25 35% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
